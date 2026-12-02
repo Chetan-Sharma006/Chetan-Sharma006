@@ -46,21 +46,31 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ---
 
-## 🚀 Featured Projects
+🚀 Featured Projects
 
-### 🌍 AI Traveller Planner
+✈️ AI Traveller Planner
+
 - AI-powered travel planning application.
 - Developed using Streamlit.
 - Deployed application.
 
-### 💳 Credit Risk Prediction
+📊 Telecom Customer Churn Prediction
+
 - Machine Learning classification project.
-- Predicts credit risk using customer data.
+- Predicts customer churn using telecom customer data.
+- Evaluated five algorithms: Logistic Regression, KNN, SVM, Decision Tree and Random Forest.
+- Achieved 80.84% accuracy and 0.61 F1-score using Logistic Regression.
+- Built to help businesses understand customer churn and improve retention strategies.
 
-### 🏠 House Price Prediction
+💳 Credit Risk Prediction
+
+- Machine Learning classification project.
+- Predicts credit risk using customer financial data.
+
+🏠 House Price Prediction
+
 - Machine Learning regression project.
-- Predicts house prices using property features.
-
+- Predicts house prices using property-related features.
 ---
 
 ## 📊 GitHub Statistics
